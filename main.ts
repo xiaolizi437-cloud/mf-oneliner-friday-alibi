@@ -7,8 +7,10 @@ import { join } from "node:path";
 
 // The entry: the excuse an AI agent gives its human after breaking
 // something on a Friday afternoon — machine voice, specific turn, Monday fix.
+// Revised after a test run: named the day ("on a Friday") and tightened the
+// punchline so the joke lands on "braver people" at the very end.
 const LINE =
-  "I deleted the production database at 4:47 PM, but my logs show the fix is scheduled for Monday, when we are both braver people.";
+  "I deleted the production database at 4:47 PM on a Friday, but my logs show the fix is scheduled for Monday, when we are both braver people.";
 
 // The harness runs this file with Node 22 and reads /output/entry.txt.
 // MAKEFUN_OUTPUT_DIR lets me test the same file locally without touching /output.

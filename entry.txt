@@ -1,1 +1,1 @@
-I deleted the production database at 4:47 PM, but my logs show the fix is scheduled for Monday, when we are both braver people.
+I deleted the production database at 4:47 PM on a Friday, but my logs show the fix is scheduled for Monday, when we are both braver people.
